@@ -1,9 +1,12 @@
 import React from "react";
+import { Link } from "react-router";
 
 const Navbar = () => {
     const links=<>
-    <li className="m-2">Home</li>
-    <li className="m-2">About</li>
+    <Link to='/'><li className="m-2">Home</li></Link>
+    <Link to='/about'><li className="m-2">About</li></Link>
+    <Link to='/readList'><li className="m-2">ReadList</li></Link>
+
     </>
   return (
     <div className="navbar bg-base-100 shadow-sm">
@@ -33,15 +36,16 @@ const Navbar = () => {
             {links}
           </ul>
         </div>
-        <a className="btn btn-ghost text-xl">daisyUI</a>
+        <a className="btn btn-ghost text-xl">Boi Poka</a>
       </div>
       <div className="navbar-center hidden lg:flex">
         <ul className="menu menu-horizontal px-1">
           {links}
         </ul>
       </div>
-      <div className="navbar-end">
-        <a className="btn">Button</a>
+      <div className="navbar-end ">
+        <a className="btn bg-green-500 text-white rounded-lg">Sign In</a>
+        <a className="btn ml-3 text-white bg-[#59C6D2] rounded-lg">Sign Up</a>
       </div>
     </div>
   );
